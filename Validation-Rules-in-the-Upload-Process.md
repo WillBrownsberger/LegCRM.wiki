@@ -3,8 +3,8 @@ LegCRM validates input data on multiple levels while giving considerable flexibi
 LegCRM considers the following questions as it looks at data that is being pre-processed for upload.
 
 The upload process can consider each question at two levels:
-•	At the column level (the columns in the input file)
-•	At the [individual data item level](http://wp-issues-crm.com/specific-fields-in-the-upload-process/) (the row items in each column).
+* At the column level (the columns in the input file)
+* At the individual data item level (the row items in each column).
 
 ## Does the input file record include enough identifying information to be saved as a new constituent?
 
@@ -19,7 +19,7 @@ The upload process can consider each question at two levels:
 
 *Item Implementation:*
 
-* No enforcement at the item level. If you inadvertently create incomplete records through with a bad file, you can always back the upload out.
+* No enforcement at the item level. If you inadvertently create incomplete records with a bad upload file, you can always back the upload out.
 
 # Does the input file include enough information to save valid phone, email, address or activity records for the constituent?
 
@@ -54,15 +54,22 @@ The upload process can consider each question at two levels:
 *Conceptual Rules:*
 * The user can make a decision as to whether input data is at least as reliable as what is already in the database and so whether that data should be allowed to replace what is in the database.
 * If not, then the user can choose to not do updates on the core constituent data (name, date of birth, gender, etc.) and address data. This would make sense, for example, if one were uploading a list of people to whom one wanted to add the same activity. The user might define soft matching ( for example, based on first five characters only) to maximize matching on low quality input data and get the activities loaded, but would want to avoid updating good database records with unreliable name and address data.
+
 *Column Implementation:*
+
 * At the default setting stage, the user can check “Protect primary constituent data and address”. If this value is checked, then no updates will be performed for the constituent or address records. However, setting protection on will not prevent the addition of new constituents. This logic is enforced in WIC_Entity_Upload_Complete.
+
 *Item Implementation:*
+
 * Setting protection on will not prevent the addition of address information if the address type (set by default, or, if default not set, on the individual record) is not already present on the database. So, if one had reliable home addresses one wanted to protect, one could set protection on, but this would not prevent the upload of rougher work address data mixed in to the input file.
 
 ## Should blank values overly existing data?
 *Conceptual Rules:*
 * Generally, the answer to this will be no, but it is a user call. One might want to allow blank values to overwrite existing values if one felt that the existing values were unreliable.
+
 *Column Implementation:*
 * N/A
+
 *Item Implementation:*
+
 * At the Set Defaults stage, the user can check “Protect all fields from being overwritten by blank input.” If this value is checked (which is the default), then no updates will be performed to any field that would write a blank into the field for an existing record or subrecord. This logic is enforced field by field in WIC_Entity_Upload_Complete.
