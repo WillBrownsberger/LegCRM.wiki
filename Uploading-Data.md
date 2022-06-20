@@ -19,7 +19,7 @@ The upload process will guide you through the steps of uploading data:
 
 You can use the upload process to upload both activities and constituents either simultaneously or separately.  It can also create new issues as it goes.  These capabilities support conversion of data from other systems. 
 
-You can return to a completed upload to back it out from the dashboard's upload panel.  (Click the top left home button to view the dashboard.)
+*You can return to a completed upload to back it out from the dashboard's upload panel.  (Click the top left home button to view the dashboard.)*
 
 For more information, see:
 * [Upload File Formats](https://github.com/WillBrownsberger/LegCRM/wiki/Upload-File-Formats)
