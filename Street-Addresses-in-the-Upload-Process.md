@@ -1,3 +1,5 @@
+This tip applies at the field mapping step in the upload process.
+
 LegCRM stores street addresses as a single field -- "123A Main Street NE, Apt. 6".  If the file you are uploading does the same, you can just map that column to the `Street Address` field bucket.
 
 However, sometimes when you upload data, the data may break out the components separately.  In this case, you can use the `Street Address parts` group of field buckets.
@@ -10,3 +12,4 @@ In general:
 * `Part 8` is for the apartment or unit number.
 
 You do not need to map fields to all the buckets in the `Street Address parts` group of field buckets.
+![image](https://user-images.githubusercontent.com/8239967/174625377-d20a5dbb-f88b-4530-9bc0-fd97dd5c89b5.png)
