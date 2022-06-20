@@ -1,5 +1,5 @@
 
-LegCRM expects upload files to be in .csv or .txt format or a similar format that includes rows of values separated by a delimiter.  LegCRM will not accept files labelled with extensions other than .csv or .txt.  LegCRM will not accept files labelled with extensions other than .csv or .txt.
+LegCRM expects upload files to be in .csv or .txt format or a similar format that includes rows of values separated by a delimiter.  LegCRM will not accept files labelled with extensions other than .csv or .txt. 
 
 You will see the screen below after you initially upload a file: 
 ![image](https://user-images.githubusercontent.com/8239967/174596547-e06ece16-bb04-4e42-8479-68609c88fa14.png)
