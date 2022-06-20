@@ -4,7 +4,7 @@ This [open source software](https://github.com/WillBrownsberger/LegCRM/blob/main
 * Support targeted outgoing bulk email based on constituent interests and geography (through an interface with Google Maps).  
 * Track constituent interests and activities.
 * Manage case and email reply assignments.
+
+The developer is a Massachusetts state senator. The developer can be reached at [william.brownsberger@masenate.gov](mailto:william.brownsberger@masenate.gov) and is happy to informally demonstrate the product to legislators or technical personnel from other states who are considering adopting the product. The developer does not seek and will not accept any remuneration in connection with this product.
   
 ### Links to all documentation appear in the sidebar.
-
-If you would like authority to add documentation to this wiki, please email william.brownsberger@masenate.gov.
