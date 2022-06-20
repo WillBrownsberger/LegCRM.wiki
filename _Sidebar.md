@@ -4,7 +4,7 @@
 [Constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents)  
 [Issues](https://github.com/WillBrownsberger/LegCRM/wiki/Issues)  
 [Activities](https://github.com/WillBrownsberger/LegCRM/wiki/Activities)   
-[Constituent and Issue Assignment](https://github.com/WillBrownsberger/LegCRM/wiki/Constituent-and-Issue-Assignment)
+[Constituent and Issue Assignment](https://github.com/WillBrownsberger/LegCRM/wiki/Constituent-and-Issue-Assignment)  
 [Offices and Users](https://github.com/WillBrownsberger/LegCRM/wiki/Offices-and-Users)
 
 ## Email Correspondence
