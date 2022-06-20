@@ -14,7 +14,7 @@
 
 ## Uploads
 
-[Alternative File Layouts] (https://github.com/WillBrownsberger/LegCRM/wiki/Alternative-Layouts-for-Upload-Files)
+[Alternative File Layouts](https://github.com/WillBrownsberger/LegCRM/wiki/Alternative-Layouts-for-Upload-Files)
 
 ## Mapping 
 
