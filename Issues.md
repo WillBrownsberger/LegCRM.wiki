@@ -26,6 +26,6 @@ The `Category` field on the above form is special.  Any term can be used as a ca
 
 ## Deleting Issues
 * Issues can be deleted using the delete button at the bottom of the boxed area in the above screenshot.
-* Best practice is to transfer the associated activities to another issue using the activity reassignment button circled below.
+* Best practice is to first transfer the associated activities to another issue using the activity reassignment button circled below.
 
 ![image](https://user-images.githubusercontent.com/8239967/174683507-76aecdd3-5194-4a8a-a5b2-ad2557e8aba6.png)
