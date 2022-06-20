@@ -1,8 +1,14 @@
 ## What are Activities?
-Activities are a data item linked to constituents and/or issues. 
+Activities are a data item linked to constituents and/or issues. Activities have the following fields
+* constituent
+* issue
+* type 
+* date
+* pro/con code 
+* free-form note.
 
 ## Uses of Activities
-* They usually represent constituent contacts -- (with activity types like `Email` or `Meeting`) -- linked to a constituent and classified using an [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues).
+* They usually represent constituent contacts -- (with types like `Email` or `Meeting`) -- linked to a constituent and classified using an [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues).
 * If a [constituent](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents) or [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues) is assigned to staff, activities can be a way taking notes on the assignment.  They can include uploaded files. 
 * They can also group [constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents)-- the [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues) could be "Town Meeting Member" and then constituents could be linked to the issue by adding activities with the `Member Of` activity type.
 
@@ -23,12 +29,12 @@ Activities can also be added through a [a bulk activity upload](https://github.c
 
 ## Activity Submenu
 
-The Activity submenu boxed above includes, in order the following tools:
+The Activity submenu (boxed above) includes, in order the following tools:
 * Add Activity -- the plus sign
 * Upload a file -- the paper clip
 * Download activities for the issue or constituent -- the down arrow
 * Send an email to all constituents active on the issue (shown only on an issue) -- the blue envelope
 * Map the the constituents active on the issue (shown only on an issue) -- the green button
 * Reassign the activities to a different issue (shown only on an issue) -- the sideways arrow
-* Delete the activities for the issue or constituent -- the trash can
+* Delete the activities for the issue (shown only on an issue) -- the trash can
 * Filter activities by type -- the filter
