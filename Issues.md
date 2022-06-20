@@ -22,7 +22,7 @@ Issues can be added or updated in two ways:
 ![image](https://user-images.githubusercontent.com/8239967/174683171-552bb856-4f24-44e4-8fb1-0c26e41111fd.png)
 
 ## Categorizing Issues
-The `Category` field on the above form is special.  Any term can be used as a category, but existing terms will be auto-suggested.  Category is a powerful field, because you can retrieve constituents with interest in all issues in a category through advanced search.
+The `Category` field on the above form is special.  Any term can be used as a category, but existing terms will be auto-suggested.  Category is a powerful field, because you can retrieve the broad group of constituents having an interest in any of the issues in the category through advanced search.
 
 ## Deleting Issues
 * Issues can be deleted using the delete button at the bottom of the boxed area in the above screenshot.
