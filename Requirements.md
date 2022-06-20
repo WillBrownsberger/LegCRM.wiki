@@ -1,5 +1,5 @@
 ## Scale
-To be cost-effective, this software usually needs to be installed at the level of a legislative branch (or a whole legislature) and used by a decent share of the members.  It needs to be configured by a legislative information services department to run within the Azure/Office environment of the branch.  It is currently in use by many senators in the Massachusetts State Senate. The publisher is a Massachusetts state senator. The publisher can be reached at william.brownsberger@masenate.gov and is happy to informally demonstrate the product to legislators or technical personnel from other states who are considering adopting the product.  The publisher does not seek and will not accept any remuneration in connection with this product.
+To be cost-effective, this software usually needs to be installed at the level of a legislative branch (or a whole legislature) and used by a decent share of the members.  It needs to be configured by a legislative information services department to run within the Azure/Office environment of the branch.
 
 ## Azure Components
 This software presumes that the legislative office is using Microsoft Office 365 and Outlook for email correspondence.
