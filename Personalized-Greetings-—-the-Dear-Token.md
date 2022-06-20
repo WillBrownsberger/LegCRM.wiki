@@ -9,8 +9,8 @@ The “Dear Token” is just a text string: |||*Dear*||| that is inserted by pre
 ![image](https://user-images.githubusercontent.com/8239967/174608685-2e4093f8-2739-4de2-a396-6729543f5309.png)
 ## What is the Dear Token good for?
 It allows you to personalize greetings in email replies from the inbox and in list sends.
-## Why does have to say Dear instead of Hi?
-It can say Dear, Hi or Hey.  You have flexibility to choose under `Controls` in the inbox.  In this documentation, the word Dear is used but it can be whichever you choose.
+## Why does it have to say Dear instead of Hi?
+It can say Dear, Hi or Hey.  You have flexibility to choose under `Controls` in the inbox.  In this documentation, the word Dear is used but it can be whichever you choose.  Your system administrator could add additional possibilities by a code change.
 ## Exactly how does the Dear Token behave?
 On the constituent add/update screen, there is a “Salutation” field.  You can put whatever you want in the salutation field. You can use it to be more formal or less formal. For example, if you have a constituent named ‘Elizabeth Smith’, you could choose the formal salutation ‘Dr. Smith’ or the informal ‘Betsy’.
 
