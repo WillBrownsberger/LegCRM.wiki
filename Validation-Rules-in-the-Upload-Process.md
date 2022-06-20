@@ -21,7 +21,7 @@ The upload process can consider each question at two levels:
 
 * No enforcement at the item level. If you inadvertently create incomplete records with a bad upload file, you can always back the upload out.
 
-# Does the input file include enough information to save valid phone, email, address or activity records for the constituent?
+## Does the input file include enough information to save valid phone, email, address or activity records for the constituent?
 
 *Conceptual Rules:*
 * For a phone record, phone number or extension must be present.
