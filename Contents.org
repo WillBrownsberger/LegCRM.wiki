@@ -1,7 +1,6 @@
 ## Videos
 
-
-![What is LegCRM?](https://user-images.githubusercontent.com/8239967/174634224-dc8a101f-8ef6-4427-933f-752e6b92800a.mp4)
+[[https://user-images.githubusercontent.com/8239967/174634224-dc8a101f-8ef6-4427-933f-752e6b92800a.mp4][What is LegCRM??]]
 
 
 
