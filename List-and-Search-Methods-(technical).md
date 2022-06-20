@@ -1,3 +1,5 @@
+LegCRM offers multiple list and download options that reuse components.  This technical document helps developers understand how the components fit together.  Note there is a horizontal slider at the bottom of the table to view all columns.
+
 * Record selection may be through original, advanced or special searches (simple/direct for search box or complex for dashboard widgets)
 * Record completion for presentation may be through original search if no subsidiary fields or through original searcj plus db_list if need additional details or through advanced search which now can one-step selection and record completion, but using the original db_list subroutine to assemble necessary additional fields for select/join
 * Downloads all run through own secondary queries
