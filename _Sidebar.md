@@ -7,14 +7,15 @@
 [Constituent and Issue Assignment](https://github.com/WillBrownsberger/LegCRM/wiki/Constituent-and-Issue-Assignment)
 
 ## Email Correspondence
-[Reply Automation](https://github.com/WillBrownsberger/LegCRM/wiki/Understanding-Email-Automation-in-LegCRM)   
+[Reply Automation](https://github.com/WillBrownsberger/LegCRM/wiki/Understanding-Email-Automation-in-LegCRM) 
+[Personalized Greetings](https://github.com/WillBrownsberger/LegCRM/wiki/Personalized-Greetings)  
 
 ## Bulk Outgoing Email
 [Assigning Emails](https://github.com/WillBrownsberger/LegCRM/wiki/Managing-Email-Assignment)  
 [Send Limits](https://github.com/WillBrownsberger/LegCRM/wiki/Email-Send-Limits)  
 
 ## Uploads
-[File Formats](https://github.com/WillBrownsberger/LegCRM/wiki/Upload-File-Formats)
+[File Formats](https://github.com/WillBrownsberger/LegCRM/wiki/Upload-File-Formats)   
 [File Layouts](https://github.com/WillBrownsberger/LegCRM/wiki/Alternative-Layouts-for-Upload-Files)  
 [Record Matching](https://github.com/WillBrownsberger/LegCRM/wiki/The-Match-Process-in-Uploads)   
 ## Mapping 
