@@ -3,6 +3,10 @@ If an email message subject line is mapped to an issue and there is a reply temp
 
 ## Subject line mapping
 
+https://user-images.githubusercontent.com/8239967/174595190-e7700c87-51d7-466d-811b-41d26104127c.mp4
+
+
+
 Reply automation is based on email subject line mapping.  Subject lines can be mapped to issues.  A mapping also includes a “Pro/Con” position as to the issue.
 
 Issues can be created in two ways: 
