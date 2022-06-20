@@ -1,5 +1,5 @@
 ## What are Activities?
-Activities are a data item linked to constituents and/or issues. Activities have the following fields
+Activities are a data item linked to constituents and/or issues. Activities have the following fields:
 * constituent
 * issue
 * type 
@@ -8,9 +8,9 @@ Activities are a data item linked to constituents and/or issues. Activities have
 * free-form note.
 
 ## Uses of Activities
-* They usually represent constituent contacts -- (with types like `Email` or `Meeting`) -- linked to a constituent and classified using an [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues).
-* If a [constituent](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents) or [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues) is assigned to staff, activities can be a way taking notes on the assignment.  They can include uploaded files. 
-* They can also group [constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents)-- the [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues) could be "Town Meeting Member" and then constituents could be linked to the issue by adding activities with the `Member Of` activity type.
+* They usually represent constituent contacts -- (with types like `Email` or `Meeting`) -- linked to a [constituent](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents)and classified using an [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues).
+* If a [constituent](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents) or [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues) is assigned to staff, activities can be a way of taking notes on the assignment.  They can include uploaded files. 
+* They can also group [constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents) -- the [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues) could be "Town Meeting Member" and then constituents could be linked to the issue by adding activities with the `Member Of` activity type.
 
 ## Finding Activities
 * Activities are generally viewed under the associated [constituent](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents) or [issue](https://github.com/WillBrownsberger/LegCRM/wiki/Issues). 
