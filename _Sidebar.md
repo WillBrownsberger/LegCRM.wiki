@@ -3,7 +3,20 @@
 [Overview of LegCRM](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM)  
 [Constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents)  
 [Issues](https://github.com/WillBrownsberger/LegCRM/wiki/Issues)  
-[Activities](https://github.com/WillBrownsberger/LegCRM/wiki/Activities)  
+[Activities](https://github.com/WillBrownsberger/LegCRM/wiki/Activities)   
+[Constituent and Issue Assignment](https://github.com/WillBrownsberger/LegCRM/wiki/Constituent-and-Issue-Assignment)
+
+## Email Correspondence
+
+## Bulk Outgoing Email
+[Assigning Emails](https://github.com/WillBrownsberger/LegCRM/wiki/Managing-Email-Assignment)  
+[Send Limits](https://github.com/WillBrownsberger/LegCRM/wiki/Email-Send-Limits)  
+
+## Uploads
+
+[Alternative File Layouts] (https://github.com/WillBrownsberger/LegCRM/wiki/Alternative-Layouts-for-Upload-Files)
+
+## Mapping 
 
 ## Technical
 [License](https://github.com/WillBrownsberger/LegCRM/blob/main/LICENSE.TXT)   
