@@ -1,5 +1,5 @@
 ## What are Activities?
-Activities are a data item linked to constituents and/or issues. Activities have the following fields:
+Activities are a data item linked to [constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents) and/or [issues](https://github.com/WillBrownsberger/LegCRM/wiki/Issues). Activities have the following fields:
 * constituent
 * issue
 * type 
