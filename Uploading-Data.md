@@ -22,5 +22,5 @@ For more information, see:
 * [Upload File Formats](https://github.com/WillBrownsberger/LegCRM/wiki/Upload-File-Formats)
 * [Alternative Layouts for Upload Files](https://github.com/WillBrownsberger/LegCRM/wiki/Alternative-Layouts-for-Upload-Files)
 * [Validation Rules in the Upload Process](https://github.com/WillBrownsberger/LegCRM/wiki/Validation-Rules-in-the-Upload-Process-(Technical))
-* 
+* [Street Addresses in the Upload Process](https://github.com/WillBrownsberger/LegCRM/wiki/Street-Addresses-in-the-Upload-Process)
 
