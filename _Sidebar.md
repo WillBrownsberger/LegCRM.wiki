@@ -20,8 +20,8 @@
 [Upload Basics](https://github.com/WillBrownsberger/LegCRM/wiki/Uploading-Data)   
 [File Formats](https://github.com/WillBrownsberger/LegCRM/wiki/Upload-File-Formats)   
 [File Layouts](https://github.com/WillBrownsberger/LegCRM/wiki/Alternative-Layouts-for-Upload-Files)  
-[Record Matching](https://github.com/WillBrownsberger/LegCRM/wiki/The-Match-Process-in-Uploads)   
 [Validation](https://github.com/WillBrownsberger/LegCRM/wiki/Validation-Rules-in-the-Upload-Process-(Technical))  
+[Record Matching](https://github.com/WillBrownsberger/LegCRM/wiki/The-Match-Process-in-Uploads)   
    
 ## Mapping 
 
