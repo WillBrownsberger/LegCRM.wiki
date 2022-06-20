@@ -7,8 +7,9 @@
 [Constituent and Issue Assignment](https://github.com/WillBrownsberger/LegCRM/wiki/Constituent-and-Issue-Assignment)
 
 ## Email Correspondence
-[Reply Automation](https://github.com/WillBrownsberger/LegCRM/wiki/Understanding-Email-Automation-in-LegCRM) 
-[Personalized Greetings](https://github.com/WillBrownsberger/LegCRM/wiki/Personalized-Greetings)  
+[Reply Automation](https://github.com/WillBrownsberger/LegCRM/wiki/Understanding-Email-Automation-in-LegCRM)   
+[Personalized Greetings](https://github.com/WillBrownsberger/LegCRM/wiki/Personalized-Greetings)   
+[Outlook Categories](https://github.com/WillBrownsberger/LegCRM/wiki/Updating-Outlook-Categories-through-LegCRM) 
 
 ## Bulk Outgoing Email
 [Assigning Emails](https://github.com/WillBrownsberger/LegCRM/wiki/Managing-Email-Assignment)  
