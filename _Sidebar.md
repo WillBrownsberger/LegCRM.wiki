@@ -9,11 +9,12 @@
 
 ## Email Correspondence
 [Reply Automation](https://github.com/WillBrownsberger/LegCRM/wiki/Understanding-Email-Automation-in-LegCRM)   
+[Assigning Emails](https://github.com/WillBrownsberger/LegCRM/wiki/Managing-Email-Assignment)  
 [Personalized Greetings](https://github.com/WillBrownsberger/LegCRM/wiki/Personalized-Greetings)   
-[Outlook Categories](https://github.com/WillBrownsberger/LegCRM/wiki/Updating-Outlook-Categories-through-LegCRM) 
+[Outlook Categories](https://github.com/WillBrownsberger/LegCRM/wiki/Updating-Outlook-Categories-through-LegCRM)  
 
 ## Bulk Outgoing Email
-[Assigning Emails](https://github.com/WillBrownsberger/LegCRM/wiki/Managing-Email-Assignment)  
+
 [Send Limits](https://github.com/WillBrownsberger/LegCRM/wiki/Email-Send-Limits)  
 
 ## Uploads
