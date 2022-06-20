@@ -1,5 +1,5 @@
-## LegCRM Basics
+This open source software (offered under the MIT License) is designed and built to meet the unique needs of legislative offices.   It  automates the burdensome task of replying to repetitive computer-generated incoming email campaigns.  It supports targeted outgoing bulk email based on constituent interests and geography (through an interface with Google Maps).  It includes basic constituent relationship and case management functions.  
 
-[Overview of LegCRM](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM)
+To be cost-effective, this software needs to be installed at the level of a legislative branch (or a whole legislature).  It needs to be configured by a legislative information services department to run within the Azure/Office environment of the branch.  It is currently in use by many senators in the Massachusetts State Senate. The publisher is a Massachusetts state senator. The publisher can be reached at william.brownsberger@masenate.gov and is happy to informally demonstrate the product to legislators or technical personnel from other states who are considering adopting the product.  The publisher does not seek and will not accept any remuneration in connection with this product.
 
 If you would like authority to add documentation to this wiki, please email william.brownsberger@masenate.gov.
