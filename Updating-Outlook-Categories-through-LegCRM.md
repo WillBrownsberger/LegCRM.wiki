@@ -1,4 +1,4 @@
-The outlook inbox has two classification features;
+The Microsoft Outlook inbox has two classification features;
 
 * Focused vs. Other (tabs)
 * Categories
