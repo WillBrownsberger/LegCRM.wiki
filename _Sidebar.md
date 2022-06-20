@@ -1,6 +1,9 @@
 ## LegCRM Basics
 
-[Overview of LegCRM](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM)
+[Overview of LegCRM](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM)  
+[Constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents)  
+[Issues](https://github.com/WillBrownsberger/LegCRM/wiki/Issues)  
+[Activities](https://github.com/WillBrownsberger/LegCRM/wiki/Activities)  
 
 ## Technical
 [License](https://github.com/WillBrownsberger/LegCRM/blob/main/LICENSE.TXT)   
