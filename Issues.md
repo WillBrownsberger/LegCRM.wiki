@@ -1,4 +1,4 @@
-## What are Issues
+## What are Issues?
 Issues are just a title and some text. They can be categorized and/or assigned to staff.  
 
 ## Uses of Issues
