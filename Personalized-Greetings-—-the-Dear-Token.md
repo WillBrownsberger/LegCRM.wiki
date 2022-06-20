@@ -1,15 +1,16 @@
 
 The system allows you to personalize greetings in bulk email sends, but this is not always a good idea.  Erroneous greetings can be off-putting.  It is safer to just jump into the message – “Thanks for reaching out . . . “.  But if you feel strongly about personalizing messages, you can use the “Dear Token”.
 
-![image](https://user-images.githubusercontent.com/8239967/174608685-2e4093f8-2739-4de2-a396-6729543f5309.png)
+
 
 
 ## What is the Dear Token?
-The “Dear Token” is just a text string: |||*Dear*||| that is inserted by pressing the `Dear` button in the reply editor.
+The “Dear Token” is just a text string: |||*Dear*||| that is inserted by pressing the `Dear` button in the reply editor.   
+![image](https://user-images.githubusercontent.com/8239967/174608685-2e4093f8-2739-4de2-a396-6729543f5309.png)
 ## What is the Dear Token good for?
 It allows you to personalize greetings in email replies from the inbox and in list sends.
 ## Why does have to say Dear instead of Hi?
-It can say Dear, Hi or Hey.  You have flexibility to choose under Controls in the inbox.  In this documentation, the word Dear is used but it can be whichever you choose.
+It can say Dear, Hi or Hey.  You have flexibility to choose under `Controls` in the inbox.  In this documentation, the word Dear is used but it can be whichever you choose.
 ## Exactly how does the Dear Token behave?
 On the constituent add/update screen, there is a “Salutation” field.  You can put whatever you want in the salutation field. You can use it to be more formal or less formal. For example, if you have a constituent named ‘Elizabeth Smith’, you could choose the formal salutation ‘Dr. Smith’ or the informal ‘Betsy’.
 
