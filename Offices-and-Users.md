@@ -1,5 +1,8 @@
+This document is good background for general users, but is generally intended for system administrators.
+
 ## Offices
-All data within the system is segmented with office codes (except the statewide voter file which is not directly viewable by any user).  All Senate offices have already been created and are viewable through the “Office” link at the top right of LegCRM.  Only super users see the Office Link.
+All data within the system is segmented with office codes (except the statewide voter file which is not directly viewable by any user).   Only super users see the Office maintenance link.
+
 The attributes of an office include:
 * Office Number – system  assigned and invariant for the life of the application. 
 * Office Email – the public email for the senator or representative.owning  the office.  
@@ -12,20 +15,20 @@ The attributes of an office include:
 
 ## Onboarding new offices
 
-New offices can be created at any time, but best practice is to create them in a batch script with all SS Codes prepopulated.  Ideally, that would be done for House offices.
+New offices can be created at any time, but best practice is to create them in a batch script with all SS Codes prepopulated.  
 
-All senate offices have already been created and fully populated with voter data, so all that needs to be done to get a new office started is:
-* Give staff and the senator access to LegCRM through AAD
-* Add the staff and senator as users to LegCRM within the office
+Once an office has been created, all that needs to be done to get a new office started is:
+* Give staff and the member access to LegCRM through Azure Active Directory
+* Add the staff and member as users to LegCRM within the office
 * Enable Outlook categories for the office if desired
-* Ask how many messages are sitting in the senator’s inbox.  If the inbox count is more than a few hundred, schedule enabling of the office for the evening.  The sync and parse routines are single threaded and serve all offices.  A large inbox will tie up the synch and parse threads until it is done.  For a box with forty thousands of emails, this can take one or two hours.
+* Ask how many messages are sitting in the member’s inbox.  If the inbox count is more than a few hundred, schedule enabling of the office for the evening.  The sync and parse routines are single threaded and serve all offices.  A large inbox will tie up the synch and parse threads until it is done.  For a box with forty thousands of emails, this can take one or two hours.
 * Enable the office
 
 Apart from the above mechanical steps for the office it is important to ask about any existing CRM that they wish to convert data from.  This is basically straightforward using the upload function, but requires some careful thought to avoid duplicate record creation and to assure that all usable data is carried forward.
 
 ## Users
 
-Before a user can see LegCRM at all, they must be granted access within Azure Active Directory by LIS.  Once that is done, they must additionally be created within LegCRM.   Users can be created when viewing an office.
+Before a user can see LegCRM at all, they must be granted access within Azure Active Directory.  Once that is done, they must additionally be created within LegCRM.   Users can be created when viewing an office.
 
 Users are created within offices and only see data within the office.  They are identified by their email which is verified against Azure Active Directory for every system interaction.  They can be created with one of the four capability levels:
 
