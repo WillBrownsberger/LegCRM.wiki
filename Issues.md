@@ -18,9 +18,11 @@ Issues can be added or updated in two ways:
   * For adds, accessed from the [the main menu](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#core-functions) -- the piece of paper icon.
   * For updates, accessed as [above](https://github.com/WillBrownsberger/LegCRM/wiki/Issues#finding-issues).
 * Through [a bulk activity upload](https://github.com/WillBrownsberger/LegCRM/wiki/Uploading-Data) initiated from [the main menu](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#core-functions).
+
 ![image](https://user-images.githubusercontent.com/8239967/174683171-552bb856-4f24-44e4-8fb1-0c26e41111fd.png)
 
 ## Deleting Issues
 * Issues can be deleted using the delete button at the bottom of the boxed area in the above screenshot.
 * Best practice is to transfer the associated activities to another issue using the activity reassignment button circled below.
+
 ![image](https://user-images.githubusercontent.com/8239967/174683507-76aecdd3-5194-4a8a-a5b2-ad2557e8aba6.png)
