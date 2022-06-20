@@ -1,4 +1,3 @@
-Updating Outlook Categories through LegCRM
 The outlook inbox has two classification features;
 
 * Focused vs. Other (tabs)
