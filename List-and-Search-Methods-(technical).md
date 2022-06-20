@@ -1,4 +1,83 @@
-# Summary
+<html>
+<styles>
+  .container
+  {
+    width: 97% !important;
+  }
+
+  .pagehead
+  {
+    margin-left: 40px !important;
+  }
+
+  .gh-header-back
+  {
+    margin-left: 0px !important;
+  }
+
+  .container > .repository-content,
+  .container > .repo-container > .repository-content
+  {
+    width: 96% !important;
+  }
+
+  .container > .with-full-navigation > .repository-content,
+  .pull-request-composer .discussion-topic
+  {
+    width: 88% !important;
+  }
+
+  .column-main,
+  .repo-settings-content,
+  .settings-content,
+  .js-new-issue-form > .discussion-timeline-cols > .main
+  {
+    width: 84% !important;
+  }
+
+  .new-discussion-timeline .discussion-timeline,
+  .timeline-new-comment
+  {
+    width: 90% !important;
+    max-width: 100% !important;
+  }
+
+  .news
+  {
+    width: 78% !important;
+  }
+
+  .list-group-item-meta .branch-name .css-truncate-target
+  {
+    max-width: 100% !important;
+  }
+
+  #comments,
+  .comment-holder
+  {
+    max-width: 1100px !important;
+  }
+}
+
+@-moz-document domain("gist.github.com")
+{
+  .column
+  {
+    width: 91% !important;
+  }
+
+  .file-contents
+  {
+    width: 98% !important;
+  }
+
+  .gist-content
+  {
+    width: 88% !important;
+  }
+}
+</styles>
+</html>
 * Record selection may be through original, advanced or special searches (simple/direct for search box or complex for dashboard widgets)
 * Record completion for presentation may be through original search if no subsidiary fields or through original searcj plus db_list if need additional details or through advanced search which now can one-step selection and record completion, but using the original db_list subroutine to assemble necessary additional fields for select/join
 * Downloads all run through own secondary queries
@@ -32,7 +111,7 @@ Issue | Search Box Select   Result | _Form_Issue | _Entity w/ __   DB_Access | _
 Searches | Dash: Search Log | _List_Search | __DB_Access: special | __DB_Access: special | __Dashboard
 Uploads | Dash: Uploads | _List_Upload | __DB_Access:List | __DB_Access:Search(id) | __Dashboard
 
-#### OTHER FUNCTIONS THAT USE THE ABOVE STRUCTURES INCLUDE EMAIL SENDS TO LIST AND BULK RECLASSIFY OR DELETE
+OTHER FUNCTIONS THAT USE THE ABOVE STRUCTURES INCLUDE EMAIL SENDS TO LIST AND BULK RECLASSIFY OR DELETE
 
 NOTES:
 1. _LIST_CONSTITUENT derives rows from WIC_Query->Result; WIC_Query->List populates ->list_result, so dashboard has to swap that into result before invoking lister.
