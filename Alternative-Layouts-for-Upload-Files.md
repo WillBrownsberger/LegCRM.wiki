@@ -95,7 +95,7 @@ id,phone
 
 Note that in the 4th row, the phone number is formatted differently. That would not create a validation error. LegCRM discards non-numeric characters for phone numbers, so the 3rd and 4th rows look the same. The fifth row has an out-of-sequence ID, also not a problem, provided there is a constituent with that ID.
 
-# Mixed Record Types
+## Mixed Record Types
 
 LegCRM needs a consistent set of columns to map, so every line of the input file needs to have the same columns. The following would NOT work:
 fname, lname, city,
