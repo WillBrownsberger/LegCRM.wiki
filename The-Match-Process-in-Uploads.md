@@ -5,5 +5,7 @@ If records match, say on first name and last name, then the data in your input f
 You should try to match as many as possible using strict criteria and then use looser criteria to match out others for whom you may have incomplete or imperfect data. LegCRM attempts matches between the upload file and your existing database records in multiple passes in the order that you prioritize the match criteria. You should usually proceed from most specific to least specific, but what is most specific ( i.e., most likely to be unique ) may vary depending on your data.
 
 >Tip: You can test alternative match sequences — you are not stuck with the results of the match process. You can back up and rematch. The match options shown include only those for which you have fields mapped.
+
 ![image](https://user-images.githubusercontent.com/8239967/174591997-b3551924-9e9d-4af3-ba0c-548a857089b0.png)
+
 If records are unmatched after all passes but possess the matching fields you prioritized for at least one match pass, they will be flagged as possible additions as new constituents. They will be grouped with records containing the same values for the matching fields in the first pass in which they were unmatched. Constituents will not be added unless at least one of the input records so grouped contains a core identifier — last name, first name or email — making the new constituent viable.
