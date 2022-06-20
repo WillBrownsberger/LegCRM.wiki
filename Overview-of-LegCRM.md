@@ -20,3 +20,5 @@ Click on the main functional buttons to access the major functions of LegCRM:
 
 ![image](https://user-images.githubusercontent.com/8239967/174672586-ab373950-e385-4a4b-a213-0532107aee8a.png)
 
+**[Home](https://github.com/WillBrownsberger/LegCRM/wiki)**
+
