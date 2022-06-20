@@ -1,5 +1,5 @@
 Limitations on sending email in LegCRM
-1.  When sending a message through LegCRM, the maximum size for a message, including all attachments, is 4Meg.  A message sent with a larger attachment will fail and remain stuck in the outbox.  The message size limit is imposed by Microsoft in the Graph interface.  
+* When sending a message through LegCRM, the maximum size for a message, including all attachments, is 4Meg.  A message sent with a larger attachment will fail and remain stuck in the outbox.  The message size limit is imposed by Microsoft in the Graph interface.  
 
 * The maximum number of messages that one can send in a single bulk send is 1000.  The system will advise you if you are attempting to send to an oversize group.  LegCRM is not intended for use as a newsletter mailer.  It is intended to support targeted responses -- e.g., to all people who have emailed on a particular issue  or all who live near a certain public project.  These will typically have under 1000 addressees. *This limit can be raised or lowered by system administrators by setting `WP_ISSUES_CRM_MESSAGE_MAX_SINGLE_SEND` in `legcrm-config.php`.*
 
