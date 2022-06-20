@@ -12,7 +12,8 @@ Click on the main functional buttons to access the major functions of LegCRM:
 * Constituent Add/Update
 * Issue Add/Update
 * Advanced Search
-* Upload and Documentation (this wiki).
+* Upload
+* Documentation (this wiki).
 
 ![image](https://user-images.githubusercontent.com/8239967/174672586-ab373950-e385-4a4b-a213-0532107aee8a.png)
 
