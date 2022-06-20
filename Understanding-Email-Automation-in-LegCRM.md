@@ -7,13 +7,13 @@ Reply automation is based on email subject line mapping.  Subject lines can be m
 
 Issues can be created in two ways: 
 * Directly, through the main interface – click the document icon. 
-![image](https://user-images.githubusercontent.com/8239967/174593179-f27f806a-954e-4794-8975-a1a4d6a99c2e.png)
-
 * Or in the email reply interface, from an incoming email subject line -- click the ‘+’ button.  
-![image](https://user-images.githubusercontent.com/8239967/174593355-bf5a6abd-013e-46f7-9f4d-be080d0c2539.png)
 
+Subject line mappings can be created in two ways: 
+* Directly, through the Subjects folder within email.  
+* Or, in the email reply interface, by checking “Map” when replying to or archiving a message.   
 
-Subject line mappings can be created in two ways: Directly, through the Subjects folder within email.  Or, in the email reply interface, by checking “Map” when replying to or archiving a message.   If a message is replied to without saving or loading a reply template, the “Confirm” dialog with “Map” option is not presented.  The “Confirm” dialog is presented only when either (a) a message is directly archived without replying; or (b) a standard reply is either loaded or saved for the message; or (c) the subject line has already been grouped as mapped.   In case (c), it is not necessary to click map again:  The dialog is presented to alert the user that they are replying to multiple messages at once.  
+If a message is replied to without saving or loading a reply template, the “Confirm” dialog with “Map” option is not presented.  The “Confirm” dialog is presented only when either (a) a message is directly archived without replying; or (b) a standard reply is either loaded or saved for the message; or (c) the subject line has already been grouped as mapped.   In case (c), it is not necessary to click map again:  The dialog is presented to alert the user that they are replying to multiple messages at once.  
 
 When a new issue arrives in the inbox, LegCRM checks for the most recent subject line mapping and assigns an issue and pro-con to the message based on that mapping, provided that the mapping has not expired.  Mappings expire according to the forget interval set in email controls.  The assigned issue and pro-con are saved on the message record in the database and if a new mapping is stored for the same subject line (or a wild card subject line that covers the subject line), they are updated immediately.  Similarly, if a mapping is deleted, messages with the mapped subject will be remapped according to any applicable unexpired mapping, or if none, will be unmapped (mapped issue set to 0 and pro-con set to empty string).  Note that the expiration of a subject line mapping does not trigger a remapping of messages, so that if a message in the inbox is allowed to age past the mapping expiration interval, sweeps may pick up expired mappings.
 
@@ -31,6 +31,9 @@ If a user starts a reply to a message, but does not go through and send it, the 
 Use of Reply Templates
 
 When a user is in the reply editor, they have the option of saving their current reply as a reply template.  The reply template will be associated with the issue and pro-con combination currently displayed in the editor.  If there is already a saved reply template for that combination, they will have the option of loading the template.  The save and load buttons flash green when they are enabled.  Saved templates can only be created in the reply editor, but previously created templates can be browsed, updated and/or deleted in the Saved folder.
+
+https://user-images.githubusercontent.com/8239967/174594325-c26dd820-cc96-44cf-a397-b77f42b7b4b7.mp4
+
 
 ## Sweeping
 
