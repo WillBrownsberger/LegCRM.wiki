@@ -1,3 +1,5 @@
+## Best Bet: [Watch the Video](https://user-images.githubusercontent.com/8239967/174595190-e7700c87-51d7-466d-811b-41d26104127c.mp4)
+
 ## Summary
 If an email message subject line is mapped to an issue and there is a reply template saved for that issue (and pro/con position), then (a) the reply will be automatically loaded when the email message is opened and (b) the message can also be “swept” from the inbox without opening it – reply will be sent and the message recorded for the constituent.  If a message with a mapped subject line is “swept” but there is no reply template saved for the subject line (and pro/con position), it will be recorded as having been received and no reply will be sent.
 
