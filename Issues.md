@@ -2,9 +2,9 @@
 Issues are just a title and some text. They can be categorized and/or assigned to staff.  
 
 ## Uses of Issues
-* They are primarily a way of tracking constituent interests -- constituent [activities](https://github.com/WillBrownsberger/LegCRM/wiki/Activities) (with types like emails or meetings) are associated with issues.
+* They are primarily a way of tracking constituent interests -- constituent [activities](https://github.com/WillBrownsberger/LegCRM/wiki/Activities) (with activity types like `Email` or `Meeting`) are associated with issues.
 * If assigned to staff, they can be a way of tracking tasks for staff, using the Staff Work Status and Assigned Issues widgets on [the dashboard](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#dashboard).
-* They can tool for grouping constituents -- the issue could be "Town Meeting Member" and then constituents could be linked to the issue by addinging activities with the `Member Of` activity type.
+* They can also group constituents -- the issue could be "Town Meeting Member" and then constituents could be linked to the issue by addinging activities with the `Member Of` activity type.
 
 ## Finding Issues
 Existing Issues can be accessed three ways:
@@ -20,6 +20,9 @@ Issues can be added or updated in two ways:
 * Through [a bulk activity upload](https://github.com/WillBrownsberger/LegCRM/wiki/Uploading-Data) initiated from [the main menu](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#core-functions).
 
 ![image](https://user-images.githubusercontent.com/8239967/174683171-552bb856-4f24-44e4-8fb1-0c26e41111fd.png)
+
+## Categorizing Issues
+The `Category` field on the above form is special.  Any term can be used as a category, but existing terms will be auto-suggested.  Category is a powerful field, because you can retrieve constituents with interest in all issues in a category through advanced search.
 
 ## Deleting Issues
 * Issues can be deleted using the delete button at the bottom of the boxed area in the above screenshot.
