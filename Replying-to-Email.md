@@ -1,4 +1,7 @@
-LegCRM's reply interface (click an email in the inbox) streamlines progress through the inbox.  Most features identify themselves and there is also a help button, but the annotated screenshot below may be helpful for new users.
+LegCRM's reply interface streamlines progress through the inbox.  Most features identify themselves and there is also a help button, but the annotated screenshot below may be helpful for new users.
+
+![image](https://user-images.githubusercontent.com/8239967/174693476-8b85de98-00fd-42d2-ad64-9c6551ebcb3b.png)
+
 1. Archive Button
 * moves messages out of the LegCRM Inbox into the LegCRM Archive; 
 * synchronizes the same messages from Inbox to Trash in Outlook;
@@ -29,9 +32,15 @@ LegCRM's reply interface (click an email in the inbox) streamlines progress thro
 * assigns the new issue in the Issue Assignment Drop Down.
 11. Dear Token Insert Button
 * inserts a [dear token](https://github.com/WillBrownsberger/LegCRM/wiki/Personalized-Greetings).
-12. Saves Reply Template Button
-* saves the content of the reply pane (below) as a standard reply for Issue and Pro/Con assigned.
+12. Save Reply Template Button
+* saves the content of the reply pane (below) as a standard reply for Issue and Pro/Con assigned (items 7 and 8 above);
+* flashes green when the content of the reply pane has changed and should be saved.
+13. Load Reply Template Button
+* loads the saved standard reply for Issue and Pro/Con assigned to the issue;
+* flashes green when there is a standard reply available.
+14. Help button
+* toggles display of a short help screen.
 
 
-![image](https://user-images.githubusercontent.com/8239967/174693476-8b85de98-00fd-42d2-ad64-9c6551ebcb3b.png)
+
 
