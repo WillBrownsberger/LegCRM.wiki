@@ -1,6 +1,8 @@
-LegCRM's reply interface streamlines progress through the inbox.  Most features identify themselves and there is also a help button, but the annotated screenshot below may be helpful for new users.  
+## Learning Options for the Email Reply Interface
+* Just do it! Most features of the reply box identify themselves and there is also a help button.
+* Get a [4:28 overview on on YouTube](https://youtu.be/8MdsgEiI7wA).
+* Read on to go through the annotated screenshot below.
 
-You can get a [video explanation of the reply interface here on YouTube](https://youtu.be/8MdsgEiI7wA).
 
 ![image](https://user-images.githubusercontent.com/8239967/174693476-8b85de98-00fd-42d2-ad64-9c6551ebcb3b.png)
 
