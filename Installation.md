@@ -5,8 +5,8 @@ The installation will depend somewhat on the environment and requires the skills
 * Configure the SQL Server to be accessible only to the Web App and to the Web Jobs configured further below.
 2. Install all of the contents of the LegCRM directory, excepting the /LegCRMtoGraph subdirectory, in the web root directory of the Azure Web App.
 ## PHP Web App Config
-1. Edit legcrm-config.php to reflect the Azure Web App and Azure SQL server location and credentials.  
-2. If they are available available, edit legcrm-config.php to add the legislative district geojson files (model them on the samples in the GeoJSON directory), the Google Maps key, and the U.S. Postal Service API key.  
+1. Edit legcrm-config.php to reflect the Azure Web App and Azure SQL server location and credentials. 
+2. If they are available, edit legcrm-config.php to add the legislative district geojson files (model them on the samples in the GeoJSON directory), the Google Maps key, and the U.S. Postal Service API key.  
 ## Database Setup
 1. Using credentials with authority to create databases and all other objects, execute the scripts in the /sql subdirectory in the following order: 
 * /structure/structures.sql
