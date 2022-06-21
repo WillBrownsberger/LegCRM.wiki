@@ -30,11 +30,12 @@ The installation will depend somewhat on the environment and requires the skills
 ## Webjobs for Graph Access
 1. Use the files in /LegCRMtoGraph to populate a repo in your Azure Devops and configure appSettings.json in each of the four subdirectories to reflect your Azure configuration.
 2. Create an Azure Secret Vault for saving database passwords and API key.  Put the URL of the vault in appSettings.json.
-3. Populate the Secret Vault with secrets named consistently with your appSettings.json.  The jobs accessing the database will get the server, database, userID and password from the vault, using the names for these values that you configure in appSettings.json.  View the relevant code [here](https://github.com/WillBrownsberger/LegCRM/blob/main/LegCRMtoGraph/LegCRMtoGraph/SetAccessObjects.cs). These secrets are passed to the [.NET SQL Connection String Builder](https://docs.microsoft.com/en-us/dotnet/api/system.data.sqlclient.sqlconnectionstringbuilder?view=dotnet-plat-ext-6.0).
+3. Populate the Secret Vault with secrets named consistently with your appSettings.json.  The jobs accessing the database will get the server, database, userID and password from the vault, using the *names for these values* that you configure in appSettings.json.   The appSettings.json contains only the names of these values as they are stored in the vault. View the relevant code [here](https://github.com/WillBrownsberger/LegCRM/blob/main/LegCRMtoGraph/LegCRMtoGraph/SetAccessObjects.cs). These secrets are passed to the [.NET SQL Connection String Builder](https://docs.microsoft.com/en-us/dotnet/api/system.data.sqlclient.sqlconnectionstringbuilder?view=dotnet-plat-ext-6.0).
 * KeyVaultSecret DataSource      = vaultClient.GetSecret(appConfig["ServerName"]);
 * KeyVaultSecret UserID          = vaultClient.GetSecret(appConfig["UserIDName"]);
 * KeyVaultSecret Password        = vaultClient.GetSecret(appConfig["PasswordName"]);
 * KeyVaultSecret InitialCatalog  = vaultClient.GetSecret(appConfig["DatabaseName"]);
+
 Note the Geocod.io job requires also the geocodIoApiKey to be placed in the secret vault with the name set in appSettings.json.
 4. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
 * LegCRMtoGraph synchronizes the Outlook message graph to an image in the SQL database
