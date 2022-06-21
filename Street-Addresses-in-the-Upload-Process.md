@@ -14,4 +14,4 @@ In general:
 You do not need to map fields to all the buckets in the `Street Address parts` group of field buckets.
 ![image](https://user-images.githubusercontent.com/8239967/174625377-d20a5dbb-f88b-4530-9bc0-fd97dd5c89b5.png)
 
-*NOTE:  The batch upload process does not apply US Postal Service address standardization.  However, if USPS API key is configured, addresses entered individually for constituents will be standardized.*
+*NOTE:  The batch upload process does not apply US Postal Service address standardization.  However, if a USPS API key is configured on installation, addresses entered individually for constituents will be standardized.*
