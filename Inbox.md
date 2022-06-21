@@ -1,6 +1,6 @@
 ## The Inbox
 
-LegCRM offers a view of the legislative member's Outlook Inbox (synchronized every minute or two) -- access it by clicking the envelope on the main menu.
+LegCRM offers a view of the legislative member's Outlook Inbox (synchronized every minute or two) -- access it by clicking the blue envelope on [the main menu](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#core-functions).
 
 It presents the inbox in Gmail-like tabs that appropriate to legislative activity.
 * `Individual` is everything not filtered to another category
@@ -22,4 +22,5 @@ Down the left of the inbox are access to certain other lists.
   * Automated replies for non-constituents
   * Forget days (number of days after which subject mappings expire)
   * The effect of [the Dear Token](https://github.com/WillBrownsberger/LegCRM/wiki/Personalized-Greetings) -- Dear/Hi/Hey
+
 ![image](https://user-images.githubusercontent.com/8239967/174691584-4f8f4f03-e29c-4e1a-9618-8f46b7c7767f.png)
