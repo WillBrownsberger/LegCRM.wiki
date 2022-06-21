@@ -36,9 +36,9 @@ The installation will depend somewhat on the environment and requires the skills
 * KeyVaultSecret Password        = vaultClient.GetSecret(appConfig["PasswordName"]);
 * KeyVaultSecret InitialCatalog  = vaultClient.GetSecret(appConfig["DatabaseName"]);
 
-Note the Geocod.io job requires also the geocodIoApiKey to be placed in the secret vault with the name set in appSettings.json.
+4. If using the Geocod.io job, the geocodIoApiKey needs to be placed in the secret vault with the name set in appSettings.json.
 
-4. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
+5. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
 * LegCRMtoGraph synchronizes the Outlook message graph to an image in the SQL database
 * parseMessages does message preprocessing to support the email automation (and for Offices in which Outlook Categories is enabled) applies labels to messages in the Outlook inbox to identify constituent vs. non-constituent email as well as advocacy and bulk email.  This routine may need to be customized to meet classification preferences of the institution.
 * SendMailGraph sends messages originated in the app under the name of the originating office's email address
