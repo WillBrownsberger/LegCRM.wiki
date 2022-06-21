@@ -2,7 +2,7 @@
 
 LegCRM offers a view of the legislative member's Outlook Inbox (synchronized every minute or two) -- access it by clicking the blue envelope on [the main menu](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#core-functions).
 
-It presents the inbox in Gmail-like tabs that appropriate to legislative activity.
+It presents the inbox in Gmail-like tabs, appropriate to legislative activity.
 * `Individual` is everything not filtered to another category
 * `Bulk` is email sent to lists.
 * `Gov` is email sent from government addresses (this can be refined with installation code changes)
