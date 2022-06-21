@@ -15,7 +15,7 @@ The inbox is shown by default in full screen mode, but the x at the top right, e
 Down the left of the inbox are access to certain other lists.
 * `Drafts`, `Archive`, `Outbox` and `Sent` are what you would expect them to be, except that `Drafts` does *not* include draft replies originated in the [main reply interface](https://github.com/WillBrownsberger/LegCRM/wiki/Replying-to-Email) -- those drafts stay within that interface until sent or discarded.
 * `Saved` lists saved automated replies for incoming emails on particular issues (pro or con).
-* `Subjects` shows mappings from subject lines to particular issues (pro or con)
+* `Subjects` shows mappings from subject lines to particular issues (pro or con) [for automation](https://github.com/WillBrownsberger/LegCRM/wiki/Understanding-Email-Automation-in-LegCRM)
 * `Blocked` shows the list of blocked individual email addresses and blocked domains
 * `Controls` show settings for:
   * Signatures (for the signed in user)
