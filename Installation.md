@@ -1,5 +1,5 @@
-The installation will depend somewhat on the environment, but the major steps are:
-## Major Components
+The installation will depend somewhat on the environment and requires the skills of an Azure administrator.  This document identifies the major steps.
+## Components Installation
 1. Configure a PHP Web App (PHP Version 8.0, latest available in Azure as of publication) and an SQL Server in Azure.
 * Configure the Web App to be accessible only for users authorized in Azure Active Directory; the App relies on Azure AAD services to identify authorized users
 * Configure the SQL Server to be accessible only to the Web App and to the Web Jobs configured further below.
