@@ -1,7 +1,21 @@
-## Summary
+## Usage
+This document should be reviewed after a person has a basic feel for the [inbox](https://github.com/WillBrownsberger/LegCRM/wiki/Inbox) and the [reply interface](https://github.com/WillBrownsberger/LegCRM/wiki/Replying-to-Email).
+
+## Basics of Automation
+
+The button with the fast-forward arrow at the top of the inbox offers you the capability to just sweep the previously seen subject lines from the inbox (replying and doing all record keeping).  Or you can review messages individually, but they will be pre-assigned to Issues and Pro/Con codes and a reply will be suggested so you can simply hit send.
+
+LegCRM does not do any thinking for itself.  It simply repeats choices that you direct it to repeat as to emails having the *case-sensitive exact same* incoming subject line.
+
+To automate future replies:
+* draft appropriate replies for use with repetitive emails;
+* save reply templates [see item 12 in the reply interface](https://github.com/WillBrownsberger/LegCRM/wiki/Replying-to-Email);
+* when you hit `Send` choose to `Map Subject Line` in the Confirm popup (which only comes up when you have saved a template.
+![image](https://user-images.githubusercontent.com/8239967/174696283-1c8befbd-acd9-44af-a98d-673d2cea8b7c.png)
+
 If an email message subject line is mapped to an issue and there is a reply template saved for that issue (and pro/con position), then (a) the reply will be automatically loaded when the email message is opened and (b) the message can also be “swept” from the inbox without opening it – reply will be sent and the message recorded for the constituent.  If a message with a mapped subject line is “swept” but there is no reply template saved for the subject line (and pro/con position), it will be recorded as having been received and no reply will be sent.
 
-## Subject line mapping
+## Subject Line Mapping (more details)
 
 Reply automation is based on email subject line mapping.  Subject lines can be mapped to issues.  A mapping also includes a “Pro/Con” position as to the issue.
 
@@ -15,7 +29,11 @@ Subject line mappings can be created in two ways:
 
 If a message is replied to without saving or loading a reply template, the “Confirm” dialog with “Map” option is not presented.  The “Confirm” dialog is presented only when either (a) a message is directly archived without replying; or (b) a standard reply is either loaded or saved for the message; or (c) the subject line has already been grouped as mapped.   In case (c), it is not necessary to click map again:  The dialog is presented to alert the user that they are replying to multiple messages at once.  
 
-When a new issue arrives in the inbox, LegCRM checks for the most recent subject line mapping and assigns an issue and pro-con to the message based on that mapping, provided that the mapping has not expired.  Mappings expire according to the forget interval set in email controls.  The assigned issue and pro-con are saved on the message record in the database and if a new mapping is stored for the same subject line (or a wild card subject line that covers the subject line), they are updated immediately.  Similarly, if a mapping is deleted, messages with the mapped subject will be remapped according to any applicable unexpired mapping, or if none, will be unmapped (mapped issue set to 0 and pro-con set to empty string).  Note that the expiration of a subject line mapping does not trigger a remapping of messages, so that if a message in the inbox is allowed to age past the mapping expiration interval, sweeps may pick up expired mappings.
+When a new issue arrives in the inbox, LegCRM checks for the most recent subject line mapping and assigns an issue and pro-con to the message based on that mapping, provided that the mapping has not expired.  
+
+## Expiration of Subject Line Mappings
+
+Mappings expire according to the forget interval set in email `Controls` (on the left side of the [inbox](https://github.com/WillBrownsberger/LegCRM/wiki/Inbox).  The assigned issue and pro-con are saved on the message record in the database and if a new mapping is stored for the same subject line (or a wild card subject line that covers the subject line), they are updated immediately.  Similarly, if a mapping is deleted, messages with the mapped subject will be remapped according to any applicable unexpired mapping, or if none, will be unmapped (mapped issue set to 0 and pro-con set to empty string).  Note that the expiration of a subject line mapping does not trigger a remapping of messages, so that if a message in the inbox is allowed to age past the mapping expiration interval, sweeps may pick up expired mappings.
 
 Subject line mappings are case and accent sensitive.  One can create a case-insensitive mapping by using character classes in the Subjects creation dialog in the Subjects folder.
 
