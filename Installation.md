@@ -36,7 +36,7 @@ The installation will depend somewhat on the environment and requires the skills
 * KeyVaultSecret Password        = vaultClient.GetSecret(appConfig["PasswordName"]);
 * KeyVaultSecret InitialCatalog  = vaultClient.GetSecret(appConfig["DatabaseName"]);
 
-4. If using the Geocod.io job, the geocodIoApiKey needs to be placed in the secret vault with the name set in appSettings.json.
+4. If using the Geocod.io job, the geocodIoApiKey needs to be placed in the secret vault with the name set in appSettings.json.  Geocod.io is very inexpensive and is more than accurate enough for the purposes of this application.  Geocoding with Google costs roughly 10 times as much at last pricing but is a little more flexible and may be more accurate.
 
 5. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
 * LegCRMtoGraph synchronizes the Outlook message graph to an image in the SQL database
