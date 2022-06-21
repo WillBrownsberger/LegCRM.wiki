@@ -5,7 +5,6 @@
 [Issues](https://github.com/WillBrownsberger/LegCRM/wiki/Issues)  
 [Activities](https://github.com/WillBrownsberger/LegCRM/wiki/Activities)   
 [Constituent and Issue Assignment](https://github.com/WillBrownsberger/LegCRM/wiki/Constituent-and-Issue-Assignment)  
-[Advanced Search](https://github.com/WillBrownsberger/LegCRM/wiki/Advanced-Search)   
 [Offices and Users](https://github.com/WillBrownsberger/LegCRM/wiki/Offices-and-Users)
 
 ## Email Correspondence
@@ -15,6 +14,9 @@
 [Assigning Emails](https://github.com/WillBrownsberger/LegCRM/wiki/Managing-Email-Assignment)    
 [Personalized Greetings](https://github.com/WillBrownsberger/LegCRM/wiki/Personalized-Greetings)   
 [Outlook Categories](https://github.com/WillBrownsberger/LegCRM/wiki/Updating-Outlook-Categories-through-LegCRM)  
+
+## Advanced Search
+[Advanced Search](https://github.com/WillBrownsberger/LegCRM/wiki/Advanced-Search)  
 
 ## Bulk Outgoing Email
 [Emails to Lists](https://github.com/WillBrownsberger/LegCRM/wiki/List-Mails)  
