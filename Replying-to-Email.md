@@ -11,9 +11,12 @@ LegCRM's reply interface streamlines progress through the inbox.  Most features 
 * blocks all future messages from the same sender (and optionally the whole domain) -- messages are silently archived without notifying the sender.
 3. Record Button (the check)
 * does the same actions as the Archive button but also;
-* records an Email In activity for the matched constituent or;
+* records an `Email In` activity for the matched constituent or;
 * creates a new constituent if unmatched.
-* the adjacent `Send` button does all of the above and sends the reply message.
+* the adjacent `Send` button 
+  * does all of the above; 
+  * sends the reply message;
+  * records an `Email Out` activity for the constituent.
 4. Parse Button
 * displays the analysis by LegCRM's automated message parser of the constituent's physical address if embedded in the email text.
 5. Match Constituent Drop Down
