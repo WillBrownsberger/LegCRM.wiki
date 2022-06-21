@@ -3,17 +3,22 @@ This document should be reviewed after a person has a basic feel for the [inbox]
 
 ## Basics of Automation
 
-The button with the fast-forward arrow at the top of the inbox offers you the capability to just sweep the previously seen subject lines from the inbox (replying and doing all record keeping).  Or you can review messages individually, but they will be pre-assigned to Issues and Pro/Con codes and a reply will be suggested so you can simply hit send.
+The button with the fast-forward arrow at the top of the inbox glows green and offers you the capability to just sweep previously seen subject lines if they appear in the inbox (replying and doing all record keeping).  You can also review the messages individually, but they will be pre-assigned to Issues and Pro/Con codes and a reply will be suggested so you can simply hit send.
 
 LegCRM does not do any thinking for itself.  It simply repeats choices that you direct it to repeat as to emails having the *case-sensitive exact same* incoming subject line.
 
 To automate future replies:
 * draft appropriate replies for use with repetitive emails;
 * save reply templates [see item 12 in the reply interface](https://github.com/WillBrownsberger/LegCRM/wiki/Replying-to-Email);
-* when you hit `Send` choose to `Map Subject Line` in the Confirm popup (which only comes up when you have saved a template.
+* when you hit `Send` choose to `Map Subject Line` in the Confirm popup (which only comes up when you have saved a template).
+
 ![image](https://user-images.githubusercontent.com/8239967/174696283-1c8befbd-acd9-44af-a98d-673d2cea8b7c.png)
 
-If an email message subject line is mapped to an issue and there is a reply template saved for that issue (and pro/con position), then (a) the reply will be automatically loaded when the email message is opened and (b) the message can also be “swept” from the inbox without opening it – reply will be sent and the message recorded for the constituent.  If a message with a mapped subject line is “swept” but there is no reply template saved for the subject line (and pro/con position), it will be recorded as having been received and no reply will be sent.
+Once you have saved a reply template for the issue (and pro/con position) and mapped the subject line to it, then for all future messages with the same subject line (including unanswered messages in the inbox):
+* the reply template will be automatically loaded when the email message is opened and 
+* the message can also be “swept” from the inbox without opening it – reply will be sent and the message recorded for the constituent.  
+
+If a message with a mapped subject line is “swept” but there is no reply template saved for the subject line (and pro/con position), it will be recorded as having been received and no reply will be sent.
 
 ## Subject Line Mapping (more details)
 
@@ -43,10 +48,11 @@ Messages that have a mapped subject line will always be presented in the Advocac
 
 Messages, even messages with the same subject line, will have their own line in the inbox unless and until their subject line is mapped.
 
-Messages with a mapped subject line will be grouped by subject line in normal inbox view and marked as “Mapped”.  Note that if a wild card subject line mapping matches multiple subject lines in the inbox, the messages mapped will not be grouped all together.  They will be grouped by their own subjects, although all map to the same issue.  This is a safety feature to allow the user to avoid inadvertent sweep of messages grouped by an overbroad wild card mapping.  The user can always switch to an ungrouped view of messages by clicking the “1” button and toggle back to grouped by clicking “n”.
+Messages with a mapped subject line will be grouped by subject line in normal inbox view and marked as “Mapped”.  Note that if a wild card subject line mapping matches multiple subject lines in the inbox, the messages mapped will not be grouped all together.  They will be grouped by their own subjects, although all map to the same issue.  This is a safety feature to allow the user to avoid inadvertent sweep of messages grouped by an overbroad wild card mapping.  The user can always switch to an ungrouped view of messages by clicking the `1` button and toggle back to grouped by clicking `n` (top right row of buttons in the [inbox](https://github.com/WillBrownsberger/LegCRM/wiki/Inbox).
 
-If a user starts a reply to a message, but does not go through and send it, the message will never again be grouped.  The draft reply (automatically within 5 seconds after a keystroke) will be available to send for that individual message only.  When messages with the same subject line are grouped and the user scrolls through the messages within that subject line grouping, a draft reply is associated with the particular message that the user is presently viewing if and only if the user types a keystroke while viewing that message.    
-Use of Reply Templates
+If a user starts a reply to a message, but does not go through and send it, the message will never again be grouped.  The draft reply (automatically within 5 seconds after a keystroke) will be available to send for that individual message only.  When messages with the same subject line are grouped and the user scrolls through the messages within that subject line grouping, a draft reply is associated with the particular message that the user is presently viewing if and only if the user types a keystroke while viewing that message. 
+   
+## Use of Reply Templates
 
 When a user is in the reply editor, they have the option of saving their current reply as a reply template.  The reply template will be associated with the issue and pro-con combination currently displayed in the editor.  If there is already a saved reply template for that combination, they will have the option of loading the template.  The save and load buttons flash green when they are enabled.  Saved templates can only be created in the reply editor, but previously created templates can be browsed, updated and/or deleted in the Saved folder.
 
@@ -55,7 +61,7 @@ https://user-images.githubusercontent.com/8239967/174594325-c26dd820-cc96-44cf-a
 
 ## Sweeping
 
-Messages are sweepable if there is a mapped issue for the message (based on subject line only) and there has been no individual action on the message like beginning a draft reply or individually altering the assigned issue.  Sweepable messages are grouped by subject line when the inbox is in grouped mode.  (Grouped is the default presentation mode -- click “1” to ungroup.)  Sweeped messages are also highlighted in bold and bear the legend “Mapped”, even in ungrouped mode.
+Messages are sweepable if there is a mapped issue for the message (based on subject line only) and there has been no individual action on the message like beginning a draft reply or individually altering the assigned issue.  Sweepable messages are grouped by subject line when the inbox is in grouped mode.  (Grouped is the default presentation mode -- click `1` to ungroup.)  Sweeped messages are also highlighted in bold and bear the legend “Mapped”, even in ungrouped mode.
 
 When there are sweepable messages in the inbox the Sweep button (green >>) is activated.  The sweep button will act on sweepable messages as follows:  If there is an applicable reply template (for the mapped issue and pro/con combination), it will send the reply and archive the messages to the mapped issue.  If there is no corresponding saved reply template or a blank trained reply template, it will just archive the issues.
 
