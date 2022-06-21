@@ -16,7 +16,7 @@
 [Outlook Categories](https://github.com/WillBrownsberger/LegCRM/wiki/Updating-Outlook-Categories-through-LegCRM)  
 
 ## Bulk Outgoing Email
-[Emails to Lists](https://github.com/WillBrownsberger/LegCRM/wiki/List-Mails)
+[Emails to Lists](https://github.com/WillBrownsberger/LegCRM/wiki/List-Mails)  
 [Send Limits](https://github.com/WillBrownsberger/LegCRM/wiki/Email-Send-Limits)  
 
 ## Uploads
