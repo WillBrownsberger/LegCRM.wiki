@@ -1,6 +1,6 @@
 The Advanced Search Function is accessible via the magnifying glass on [the main menu](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#core-functions). 
 
-# Conducting Searches
+## Defining Searches
 
 The following entities can be listed through advanced search:
 * [Constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents)   
@@ -12,7 +12,7 @@ Construct searches by combining terms applicable to these entities.  For example
 ![image](https://user-images.githubusercontent.com/8239967/174701883-fb4c1794-d753-411b-a83d-728304f8772f.png)
 
 
-# Using Search Results
+## Using Search Results
 
 The search above produces a list of constituents -- obscured in the shot below.  Clicking on any of them on the list will go to the Add/Update screen for them.  
 
