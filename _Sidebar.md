@@ -20,6 +20,9 @@
 [Emails to Lists](https://github.com/WillBrownsberger/LegCRM/wiki/List-Mails)  
 [Send Limits](https://github.com/WillBrownsberger/LegCRM/wiki/Email-Send-Limits)  
 
+## Downloads
+[Downloads](https://github.com/WillBrownsberger/LegCRM/wiki/Downloads)
+
 ## Uploads
 [Upload Basics](https://github.com/WillBrownsberger/LegCRM/wiki/Uploading-Data)   
 [File Formats](https://github.com/WillBrownsberger/LegCRM/wiki/Upload-File-Formats)   
