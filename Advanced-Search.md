@@ -14,7 +14,7 @@ Construct searches by combining terms applicable to these entities.  For example
 
 ## Using Search Results
 
-The search above produces a list of constituents -- obscured in the shot below.  Clicking on any of them on the list will go to the Add/Update screen for them.  
+The search above produces a list of 9 constituents -- obscured in the shot below.  Clicking a constituent the list will open the Add/Update screen for the constituent.  
 
 Across the top of the list are options to:
 
