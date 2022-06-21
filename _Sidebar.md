@@ -16,7 +16,7 @@
 [Outlook Categories](https://github.com/WillBrownsberger/LegCRM/wiki/Updating-Outlook-Categories-through-LegCRM)  
 
 ## Bulk Outgoing Email
-
+[Emails to Lists](https://github.com/WillBrownsberger/LegCRM/wiki/List-Mails)
 [Send Limits](https://github.com/WillBrownsberger/LegCRM/wiki/Email-Send-Limits)  
 
 ## Uploads
@@ -28,6 +28,7 @@
 [Record Matching](https://github.com/WillBrownsberger/LegCRM/wiki/The-Match-Process-in-Uploads)   
    
 ## Mapping 
+[Mapping Constituents](https://github.com/WillBrownsberger/LegCRM/wiki/Mapping)  
 
 ## Technical
 [License](https://github.com/WillBrownsberger/LegCRM/blob/main/LICENSE.TXT)   
