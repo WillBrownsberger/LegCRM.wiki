@@ -8,6 +8,7 @@
 [Offices and Users](https://github.com/WillBrownsberger/LegCRM/wiki/Offices-and-Users)
 
 ## Email Correspondence
+[The Inbox](https://github.com/WillBrownsberger/LegCRM/wiki/Inbox)   
 [Reply Automation](https://github.com/WillBrownsberger/LegCRM/wiki/Understanding-Email-Automation-in-LegCRM)   
 [Assigning Emails](https://github.com/WillBrownsberger/LegCRM/wiki/Managing-Email-Assignment)  
 [Personalized Greetings](https://github.com/WillBrownsberger/LegCRM/wiki/Personalized-Greetings)   
