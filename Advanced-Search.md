@@ -26,5 +26,5 @@ Across the top of the list are options to:
 * Delete the list
 * Name the search for reuse in the Search Log widget on [the dashboard](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#dashboard).
 
-![image](https://user-images.githubusercontent.com/8239967/174702669-7823e5da-44e2-4f82-aaa2-1cfac4ba20ed.png)
+![image](https://user-images.githubusercontent.com/8239967/174702781-7b2ef087-192e-4441-b4b9-0f9d7edcdcec.png)
 
