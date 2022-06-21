@@ -1,4 +1,4 @@
-LegCRM is not designed as a bulk emailer, but it does allow sending to lists of constituents subject to [volume limits](https://github.com/WillBrownsberger/LegCRM/wiki/Email-Send-Limits).   
+LegCRM is not designed as a bulk emailer, but it does allow sending to lists of constituents subject to [volume limits](https://github.com/WillBrownsberger/LegCRM/wiki/Email-Send-Limits).   Messages will go out with the member's email address as the sender (regardless of who on the staff is sending the message).
 
 When a constituent list is displayed, the envelope button above the list will load a message editor for a mailing to the constituents on the list.
 
