@@ -43,7 +43,7 @@ The installation will depend somewhat on the environment and requires the skills
 *  Terms > Places.cs should include a pipe separated list of municipalities in the state and perhaps some colloquial place names that may be used in addresses;
 *  Terms > SpecialStreets.cs should include any locally valid single word street names like "Broadway" ( as opposed to the usual two word names like "Broad ST")
 *  ExtractAddress.cs should be customized in several lines
->  * line 33, maZipCode should be set equal to a regular expression defining the zipcode range for the state
+    line 33, maZipCode should be set equal to a regular expression defining the zipcode range for the state
 
 
 6. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
