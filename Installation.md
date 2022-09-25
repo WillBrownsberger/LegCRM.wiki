@@ -41,15 +41,15 @@ The installation will depend somewhat on the environment and requires the skills
 5. To support incoming email address parsing, it is necessary to review and localize the terms in LegCRMtoGraph > parseMessages > AddressExtraction 
 *  Terms > Disqualifiers.cs should include the zip code of the legislature if it is a dedicated zip code;
 *  Terms > Places.cs should include a pipe separated list of municipalities in the state and perhaps some colloquial place names that may be used in addresses;
-*  Terms > SpecialStreets.cs should include any locally valid single word street names like "Broadway" ( as opposed to the usual two word names like "Broad ST")
-*  Terms > the list in States49.cs should be customized to include Massachusetts and exclude the state of installation
-*  ExtractAddress.cs should be customized in two lines
-    * line 33, maZipCode should be set equal to a regular expression defining the zipcode range for the state of installation
+*  Terms > SpecialStreets.cs should include any locally valid single word street names like "Broadway" ( as opposed to the usual two word names like "Broad ST");
+*  Terms > the list in States49.cs is a list of 'out of state' state names; it should be customized to include Massachusetts and exclude the state of installation;
+*  ExtractAddress.cs should be customized in two lines --
+    * line 33, maZipCode should be set equal to a regular expression defining the zipcode range for the state of installation;
     * line 72, the state names should be set to the common variations of the state name in question.
 
 6. For best results in isolating bulk and advocacy mailers it may be helpful to review and localize the terms in LegCRMtoGraph > parseMsessages > AssignCategory > Terms
-*  BulkSenders.cs might need one or more additional terms (unique fragments of domains of local bulk senders -- senders that do list mailings that include legislators).
-*  AdvocacyMailers.cs might need one or more additional terms (unique fragments of domains of local advocacy mailers -- mailers to support 'click to email your legislator' forms that relay communications from individual constituents.
+*  BulkSenders.cs might benefit from additional terms (unique fragments of domains of local bulk senders -- senders that do list mailings that include legislators).
+*  AdvocacyMailers.cs might benefit from additional terms (unique fragments of domains of local advocacy mailers -- mailers to support 'click to email your legislator' forms that relay communications from individual constituents.
 
 7. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
 * LegCRMtoGraph synchronizes the Outlook message graph to an image in the SQL database
