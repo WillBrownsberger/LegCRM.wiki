@@ -47,9 +47,9 @@ The installation will depend somewhat on the environment and requires the skills
     * line 33, maZipCode should be set equal to a regular expression defining the zipcode range for the state of installation;
     * line 72, the state names should be set to the common variations of the state name in question.
 
-6. For best results in isolating bulk and advocacy mailers it may be helpful to review and localize the terms in LegCRMtoGraph > parseMsessages > AssignCategory > Terms
-*  BulkSenders.cs might benefit from additional terms (unique fragments of domains of local bulk senders -- senders that do list mailings that include legislators);
-*  AdvocacyMailers.cs might benefit from additional terms (unique fragments of domains of local advocacy mailers -- mailers to support 'click to email your legislator' forms that relay communications from individual constituents.
+6. To maximize identification of bulk and advocacy incoming email it may be helpful to review and localize the terms in LegCRMtoGraph > parseMsessages > AssignCategory > Terms
+*  BulkSenders.cs might benefit from additional terms -- unique fragments of domains of local bulk senders (senders that do list mailings that include legislators).
+*  AdvocacyMailers.cs might benefit from additional terms -- unique fragments of domains of local advocacy mailers (mailers to support 'click to email your legislator' forms that relay communications from individual constituents).
 
 7. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
 * LegCRMtoGraph synchronizes the Outlook message graph to an image in the SQL database
