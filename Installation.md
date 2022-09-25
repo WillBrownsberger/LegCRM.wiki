@@ -38,7 +38,15 @@ The installation will depend somewhat on the environment and requires the skills
 
 4. If using the Geocod.io job, the geocodIoApiKey needs to be placed in the secret vault with the name set in appSettings.json.  Geocod.io is very inexpensive and is more than accurate enough for the purposes of this application.  Geocoding with Google costs roughly 10 times as much at last pricing but is a little more flexible and may be more accurate.
 
-5. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
+5. For best results in address parsing, review and localize the terms lists in LegCRMtoGraph > parseMessages > AddressExtraction 
+*  Terms > Disqualifiers.cs should include the zip code of the legislature if it is a dedicated zip code;
+*  Terms > Places.cs should include a pipe separated list of municipalities in the state and perhaps some colloquial place names that may be used in addresses;
+*  Terms > SpecialStreets.cs should include any locally valid single word street names like "Broadway" ( as opposed to the usual two word names like "Broad ST")
+*  ExtractAddress.cs should be customized in several lines
+* > line 33, maZipCode should be set equal to a regular expression defining the zipcode range for the state
+
+
+6. Pipeline the C# code to setup the four key webjobs.  Each should set to run continuously in singleton mode -- they are all designed to loop and sleep efficiently.
 * LegCRMtoGraph synchronizes the Outlook message graph to an image in the SQL database
 * parseMessages does message preprocessing to support the email automation (and for Offices in which Outlook Categories is enabled) applies labels to messages in the Outlook inbox to identify constituent vs. non-constituent email as well as advocacy and bulk email.  This routine may need to be customized to meet classification preferences of the institution.
 * SendMailGraph sends messages originated in the app under the name of the originating office's email address
