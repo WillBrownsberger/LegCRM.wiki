@@ -7,4 +7,4 @@ JQuery and JQueryUI are licensed under the same MIT license as this software: ht
 
 PLupload and TinyMCE are licensed under variations of GNU Version 2.  Their license texts are included in this distribution.
 
-This software was originally developed as [a Wordpress Plugin](https://wordpress.org/plugins/wp-issues-crm/).  It has been entirely abstracted from Wordpress at the code level, doing its own web presentation, relying AzureAD for authentication and using SQL Server as a database.  However, there are a few legacy CSS styles that are still used, including some [Dashicons](https://developer.wordpress.org/resource/dashicons/#archive).
+This software was originally developed as [a Wordpress Plugin](https://wordpress.org/plugins/wp-issues-crm/).  It has been entirely abstracted from Wordpress at the code level, doing its own web presentation, relying AzureAD for authentication and using SQL Server as a database.  However, there are a few legacy Wordpress CSS styles that are still used, including some [Dashicons](https://developer.wordpress.org/resource/dashicons/#archive).
