@@ -12,7 +12,8 @@ The installation will depend somewhat on the environment and requires the skills
 * the U.S. Postal Service API key (optional -- supports address standardization and zip code lookup when saving addresses individually through the UI).  
 ## Database Setup
 1. Using credentials with authority to create databases and all other objects, execute the scripts in the /sql subdirectory in the following order: 
-* /structure/structures.sql [run whole script, then scan for catalog and run two additional lines that require index key identifiers to be added]
+* /structure/structures.sql 
+** (run whole script, then scan for "catalog" and individually run two commented lines that require index key identifiers to be added)
 * /data/interface.sql
 * all scripts in /type
 * all scripts in /function
