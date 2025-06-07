@@ -13,7 +13,7 @@ The installation will depend somewhat on the environment and requires the skills
 ## Database Setup
 1. Using credentials with authority to create databases and all other objects, execute the scripts in the /sql subdirectory in the following order: 
 * /structure/structures.sql 
-** (run whole script, then scan for "catalog" and individually run two commented lines that require index key identifiers to be added)
+* after running structures.sql, scan that script for "catalog" and individually run two commented lines that require index key identifiers to be added (may be inspected in server studio)
 * /data/interface.sql
 * all scripts in /type
 * all scripts in /function
