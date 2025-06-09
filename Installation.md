@@ -1,12 +1,13 @@
 The installation will depend somewhat on the environment and requires the skills of an Azure administrator.  This document identifies the major steps.
 ## Components Installation
 1. Configure a PHP Web App (PHP Version 8.4, latest available in Azure as of this update in 2025) and an SQL Server in Azure.
-* Configure the Web App to be accessible only for users authorized in Azure Active Directory; the App relies on Azure AAD services to identify authorized users
-* Configure the SQL Server to be accessible only to the Web App and to the Web Jobs configured further below.
+* The App relies on Microsoft authentication -- Microsoft must be configured as an identity provider in Settings->Authentication.  Note that the app itself will determine authorization, so authorized users (user@domain.com) must be defined within the app (first user manually as discussed below; additional users in the office set up interface of the app).
+* The App's access to the SQL Server relies on SQL user/password for authentication and access.  You may wish to additionally restrict access to the Web App and to the Web Jobs configured further below.  
 2. Install all of the contents of the LegCRM directory, excepting the /LegCRMtoGraph subdirectory, in the web root directory of the Azure Web App.
 ## PHP Web App Config
-1. Edit legcrm-config.php to reflect the Azure Web App and Azure SQL server location and credentials. 
-2. If they are available, edit legcrm-config.php to include:
+1. Edit legcrm-config.php to reflect the Azure Web App's Domain  
+2. Edit legcrm-config.php to reflect the Azure SQL server location and user/password. For quick start, you can use the Server admin login from Azure Server->Settings->Properties (password reset from Server->Overview), but better practice is to create a database specific user.
+3. If they are available, edit legcrm-config.php to include:
 * the legislative district geojson files (model them on the samples in the GeoJSON directory), 
 * the Google Maps API key to support [mapping](https://github.com/WillBrownsberger/LegCRM/wiki/Mapping). 
 * the U.S. Postal Service API key (optional -- supports address standardization and zip code lookup when saving addresses individually through the UI).  
