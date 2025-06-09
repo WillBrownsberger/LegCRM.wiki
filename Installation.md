@@ -3,7 +3,7 @@ The installation will depend somewhat on the environment and requires the skills
 1. Configure a PHP Web App (PHP Version 8.4, latest available in Azure as of this update in 2025) and an SQL Server in Azure.
 * The App relies on Microsoft authentication -- Microsoft must be configured as an identity provider in Settings->Authentication.  Note that the app itself will determine authorization, so authorized users (user@domain.com) must be defined within the app (first user manually as discussed below; additional users in the office set up interface of the app).
 * The App's access to the SQL Server relies on SQL user/password for authentication and access.  You may wish to additionally restrict access to the Web App and to the Web Jobs configured further below.  
-* Best practice is to configure the app to force SSL -- create and bind certificate Webapp->settings->certificates
+* Best practice is to configure the app to force SSL -- create and bind certificate Webapp->settings->certificates.  Force SSL with settings->configuration->HTTPS Only
 2. Install all of the contents of the LegCRM directory, excepting the /LegCRMtoGraph subdirectory, in the web root directory of the Azure Web App.
 ## PHP Web App Config
 1. Edit legcrm-config.php to reflect the Azure Web App's Domain  
