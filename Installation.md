@@ -6,12 +6,10 @@ The installation will depend somewhat on the environment and requires the skills
 * Best practice is to configure the app to force SSL -- create and bind certificate Webapp->settings->certificates.  Force SSL with settings->configuration->HTTPS Only
 2. Install all of the contents of the LegCRM directory, excepting the /LegCRMtoGraph subdirectory, in the web root directory of the Azure Web App.
 ## PHP Web App Config
-You can [configure LegCRM settings as Azure Environment Settings or hard code them](https://github.com/WillBrownsberger/LegCRM/wiki/Configuration-Settings)
-2. Edit legcrm-config.php to reflect the Azure SQL server location and user/password. For quick start, you can use the Server admin login from Azure Server->Settings->Properties (password reset from Server->Overview), but better practice is to create a database specific user.
-3. If they are available, edit legcrm-config.php to include:
-* the legislative district geojson files (model them on the samples in the GeoJSON directory), 
-* the Google Maps API key to support [mapping](https://github.com/WillBrownsberger/LegCRM/wiki/Mapping). 
-* the U.S. Postal Service API key (optional -- supports address standardization and zip code lookup when saving addresses individually through the UI).  
+You can [configure LegCRM settings as Azure Environment Settings or hard code them](https://github.com/WillBrownsberger/LegCRM/wiki/Configuration-Settings). Note:
+* the legislative district geojson files can be modeled on the samples in the GeoJSON directory 
+* the Google Maps API key supports [mapping functions](https://github.com/WillBrownsberger/LegCRM/wiki/Mapping). 
+* the U.S. Postal Service API key supports address standardization and zip code lookup when saving addresses individually through the UI.  
 ## Database Setup
 1. Using credentials with authority to create databases and all other objects, execute the scripts in the /sql subdirectory in the following order: 
 * /structure/structures.sql 
