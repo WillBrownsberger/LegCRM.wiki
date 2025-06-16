@@ -1,4 +1,4 @@
-# These settings may be configured as environment variables in Azure->Settings->Environment variables, or may be hard coded in legcrm-config.php in the root directory. 
+### These settings may be configured as environment variables in Azure->Settings->Environment variables, or may be hard coded in legcrm-config.php in the root directory. 
 <table>
 <tr><td>APP_SQLSRV_HOST</td><td>tcp:your_sql_server.database.windows.net,1433</td></tr>
 <tr><td>APP_SQLSRV_NAME</td><td>your_sql_database_name (packaged setup scripts use legcrm1)</td></tr>
