@@ -6,7 +6,7 @@ The installation will depend somewhat on the environment and requires the skills
 * Best practice is to configure the app to force SSL -- create and bind certificate Webapp->settings->certificates.  Force SSL with settings->configuration->HTTPS Only
 2. Install all of the contents of the LegCRM directory, excepting the /LegCRMtoGraph subdirectory, in the web root directory of the Azure Web App.
 ## PHP Web App Config
-1. Edit legcrm-config.php to reflect the Azure Web App's Domain  
+You can [configure LegCRM settings as Azure Environment Settings or hard code them](https://github.com/WillBrownsberger/LegCRM/wiki/Configuration-Settings)
 2. Edit legcrm-config.php to reflect the Azure SQL server location and user/password. For quick start, you can use the Server admin login from Azure Server->Settings->Properties (password reset from Server->Overview), but better practice is to create a database specific user.
 3. If they are available, edit legcrm-config.php to include:
 * the legislative district geojson files (model them on the samples in the GeoJSON directory), 
