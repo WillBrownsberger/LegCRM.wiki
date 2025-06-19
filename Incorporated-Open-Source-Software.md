@@ -1,4 +1,4 @@
-This software relies on three open source software components, compatible versions of which are packaged in the /js directory.
+This software relies on three open source software components, compatible 2020 versions of which are packaged in the /js directory.
 1. JQuery/JQueryUI
 2. TinyMCE
 3. PLUpload
