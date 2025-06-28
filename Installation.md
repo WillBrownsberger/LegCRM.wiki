@@ -7,8 +7,8 @@ The installation will depend somewhat on the environment and requires the skills
 2. Install all of the contents of the LegCRM directory, excepting the /LegCRMtoGraph subdirectory, in the web root directory of the Azure Web App.
 ## PHP Web App Config
 You can [configure LegCRM settings as Azure Environment Settings or hard code them](https://github.com/WillBrownsberger/LegCRM/wiki/Configuration-Settings). Note:
-* the legislative district or other geojson files can be modeled on the samples in the GeoJSON directory -- arbitrarily geojson layers can be added as and correrspondingly configured in the WP_ISSUES_CRM_MAP_DATA_LAYERS setting.
-* the Google Maps API key supports [mapping functions](https://github.com/WillBrownsberger/LegCRM/wiki/Mapping). Note that 
+* the legislative district or other geojson files can be modeled on the samples in the GeoJSON directory -- arbitrarily many geojson layers can be added  and correspondingly configured in the WP_ISSUES_CRM_MAP_DATA_LAYERS [sample setting](https://github.com/WillBrownsberger/LegCRM/wiki/Configuration-Settings).
+* the Google Maps API key supports [mapping functions](https://github.com/WillBrownsberger/LegCRM/wiki/Mapping). 
 * the U.S. Postal Service API key supports address standardization and zip code lookup when saving addresses individually through the UI.  
 ## Database Setup
 1. Using credentials with authority to create databases and all other objects, execute the scripts in the /sql subdirectory in the following order: 
