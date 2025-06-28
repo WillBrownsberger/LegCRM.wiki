@@ -1,7 +1,7 @@
 LegCRM allows the mapping and geographical selection of constituents.  
 
 The **green mapping button** can do three things.
-* On [the main menu](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#core-functions), it displays a Google map with legislative districts and municipal boundaries available.
+* On [the main menu](https://github.com/WillBrownsberger/LegCRM/wiki/Overview-of-LegCRM#core-functions), it displays a Google map whatever layers have been configured at set up -- for example, legislative districts and municipal boundaries.
 * Next to a [constituent](https://github.com/WillBrownsberger/LegCRM/wiki/Constituents) address, it will show the Google map with the address pin.
 * When a constituent list is displayed, it will show address pins for all the constituents on the list, which could be either
   * [Advanced Search](https://github.com/WillBrownsberger/LegCRM/wiki/Advanced-Search) results
